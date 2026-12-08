@@ -14,6 +14,7 @@ struct BlindKaraokeApp: App {
             NavigationStack {
                 HomeView()
             }
+            .preferredColorScheme(.dark)
         }
     }
 }

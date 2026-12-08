@@ -10,15 +10,16 @@ import SwiftUI
 struct HomeView: View {
     var body: some View {
         VStack(spacing: 24) {
-            Text("Logo")
+            Image(systemName: "music.note")
                 .font(.system(size: 70))
+                .foregroundStyle(.tint)
             
             Text("Blind Karaoke")
                 .font(.largeTitle)
                 .bold()
             
-            NavigationLink {
-                     PlayerSetupView(gameMode: .singlePlayer)
+                NavigationLink {
+                    PlayerSetupView(gameMode: .singlePlayer)
                  } label: {
                      Text("Single Player")
                          .frame(maxWidth: .infinity)
@@ -35,11 +36,16 @@ struct HomeView: View {
                  }
                  .buttonStyle(.bordered)
 
+                 NavigationLink {
+                     LeaderboardView()
+                 } label: {
+                     Label("Leaderboard", systemImage: "trophy")
+                         .frame(maxWidth: .infinity)
+                         .padding()
+                 }
+                 .buttonStyle(.bordered)
+
              }
              .padding()
          }
      }
-
-#Preview {
-    HomeView()
-}

@@ -52,7 +52,6 @@ struct CategorySelectionView: View {
 
                                 if selectedCategories.contains(category) {
                                     Image(systemName: "checkmark.circle.fill")
-                                        .foregroundStyle(.blue)
                                 } else {
                                     Image(systemName: "circle")
                                         .foregroundStyle(.secondary)

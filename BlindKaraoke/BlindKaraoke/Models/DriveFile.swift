@@ -7,12 +7,12 @@
 
 import Foundation
 
-struct DriveFile: Decodable {
+nonisolated struct DriveFile: Decodable {
     let id: String
     let name: String
     let mimeType: String
 }
 
-struct DriveFileListResponse: Decodable {
+nonisolated struct DriveFileListResponse: Decodable {
     let files: [DriveFile]
 }
